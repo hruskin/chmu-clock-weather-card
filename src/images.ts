@@ -10,10 +10,8 @@ import animatedFillCloudy from './icons/fill/svg/cloudy.svg'
 import animatedLineCloudy from './icons/line/svg/cloudy.svg'
 import animatedFillClearNight from './icons/fill/svg/clear-night.svg'
 import animatedLineClearNight from './icons/line/svg/clear-night.svg'
-import animatedFillFogNight from './icons/fill/svg/fog-night.svg'
-import animatedLineFogNight from './icons/line/svg/fog-night.svg'
-import animatedFillFogDay from './icons/fill/svg/fog-day.svg'
-import animatedLineFogDay from './icons/line/svg/fog-day.svg'
+import animatedFillFog from './icons/fill/svg/fog.svg'
+import animatedLineFog from './icons/line/svg/fog.svg'
 import animatedFillHail from './icons/fill/svg/hail.svg'
 import animatedLineHail from './icons/line/svg/hail.svg'
 import animatedFillThunderstormsNight from './icons/fill/svg/thunderstorms-night.svg'
@@ -53,10 +51,8 @@ import staticFillCloudy from './icons/fill/svg-static/cloudy.svg'
 import staticLineCloudy from './icons/line/svg-static/cloudy.svg'
 import staticFillClearNight from './icons/fill/svg-static/clear-night.svg'
 import staticLineClearNight from './icons/line/svg-static/clear-night.svg'
-import staticFillFogNight from './icons/fill/svg-static/fog-night.svg'
-import staticLineFogNight from './icons/line/svg-static/fog-night.svg'
-import staticFillFogDay from './icons/fill/svg-static/fog-day.svg'
-import staticLineFogDay from './icons/line/svg-static/fog-day.svg'
+import staticFillFog from './icons/fill/svg-static/fog.svg'
+import staticLineFog from './icons/line/svg-static/fog.svg'
 import staticFillHail from './icons/fill/svg-static/hail.svg'
 import staticLineHail from './icons/line/svg-static/hail.svg'
 import staticFillThunderstormsNight from './icons/fill/svg-static/thunderstorms-night.svg'
@@ -99,10 +95,7 @@ export const animatedIcons = {
       day: animatedLineClearDay,
       night: animatedLineClearNight
     },
-    fog: {
-      day: animatedLineFogDay,
-      night: animatedLineFogNight
-    },
+    fog: animatedLineFog,
     hail: animatedLineHail,
     lightning: {
       day: animatedLineThunderstormsDay,
@@ -139,10 +132,7 @@ export const animatedIcons = {
       day: animatedFillClearDay,
       night: animatedFillClearNight
     },
-    fog: {
-      day: animatedFillFogDay,
-      night: animatedFillFogNight
-    },
+    fog: animatedFillFog,
     hail: animatedFillHail,
     lightning: {
       day: animatedFillThunderstormsDay,
@@ -182,10 +172,7 @@ export const staticIcons = {
       day: staticLineClearDay,
       night: staticLineClearNight
     },
-    fog: {
-      day: staticLineFogDay,
-      night: staticLineFogNight
-    },
+    fog: staticLineFog,
     hail: staticLineHail,
     lightning: {
       day: staticLineThunderstormsDay,
@@ -222,10 +209,7 @@ export const staticIcons = {
       day: staticFillClearDay,
       night: staticFillClearNight
     },
-    fog: {
-      day: staticFillFogDay,
-      night: staticFillFogNight
-    },
+    fog: staticFillFog,
     hail: staticFillHail,
     lightning: {
       day: staticFillThunderstormsDay,
